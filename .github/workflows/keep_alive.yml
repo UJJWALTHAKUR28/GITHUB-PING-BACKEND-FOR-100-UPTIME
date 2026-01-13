@@ -2,9 +2,8 @@ name: Keep Hugging Face Space Alive
 
 on:
   schedule:
-    # Runs every 3 hours
     - cron: '0 */3 * * *'
-  workflow_dispatch: # Allows you to run this manually from the Actions tab for testing
+  workflow_dispatch:
 
 jobs:
   ping:
@@ -12,5 +11,4 @@ jobs:
     steps:
       - name: Ping HF Space
         run: |
-          # Replace the URL below with your actual Hugging Face Space URL
-          curl -I https://utwinner-cognivoice-backend.hf.space
+          curl -L https://utwinner-cognivoice-backend.hf.space
